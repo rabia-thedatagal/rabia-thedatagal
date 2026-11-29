@@ -18,5 +18,5 @@ I turn complex operational, financial, and compliance data into clear, actionabl
 
 #### 📫 Connect With Me
 
-* **LinkedIn:**(https://www.linkedin.com/in/rabia-basri-120494218/)
+* **LinkedIn:**(https://www.linkedin.com/in/rabia-thedatagal/)
 * **Open to:** Remote Data Analyst, Compliance Data Analyst, Financial Data Analyst, and Operations/Reporting Analyst roles.
